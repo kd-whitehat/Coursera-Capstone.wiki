@@ -29,3 +29,17 @@ We will get the numbers of the restaurant in an area and limit the radius for ea
 * The lowest number of restaurant in a district will suggest it as a most suitable location for opening the restaurant
 * The Data so extracted and added to the existing data frame is as follows
 ![Data](https://github.com/kd-whitehat/Coursera-Capstone/blob/master/3.jpg)
+### Plot a Bar Chart to get and idea of no of Restaurant in a District
+It is quite evident from the Bar Chart below that the most numbers of the restaurant are available in the Green Park, Delhi Area, Aerocity and in Lajpat Nagar Area
+![Data](https://github.com/kd-whitehat/Coursera-Capstone/blob/master/4.jpg)
+## RESULT
+From the above analysis it is evident that the best location to open the restaurant in Delhi is Bindapur New Delhi Area followed by Dilshad Garden.
+
+## CONCLUSION
+The above analysis can be vastly improved with an addition of -
+
+* population data of the districts
+* Crime Rate data of a district
+* Real Estate cost of an area
+* Per Capita Income of people living in an area etc.
+The type of restaurants can also be decided as per the ratings of the already existing restaurants in an area.
